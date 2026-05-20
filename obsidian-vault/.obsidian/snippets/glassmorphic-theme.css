@@ -1,0 +1,396 @@
+/* ============================================
+   GLASSMORPHIC THEME — Ultra-Modern Dark Vault
+   Overrides Obsidian default with glass/acrylic
+   ============================================ */
+
+/* --- Animated gradient background --- */
+@keyframes ambientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* --- Root variables: dark glass palette --- */
+body {
+  --glass-background: rgba(15, 15, 25, 0.72);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  --glass-blur: 20px;
+  --glass-accent: #7c3aed;
+  --glass-accent2: #a855f7;
+  --glass-accent3: #6d28d9;
+  --glass-card-radius: 16px;
+  --glass-surface: rgba(20, 20, 35, 0.85);
+  --glass-surface-hover: rgba(30, 30, 50, 0.9);
+}
+
+/* --- Main background: deep dark gradient with subtle animation --- */
+.theme-dark,
+.theme-dark .workspace,
+.theme-dark .workspace-split,
+.theme-dark .workspace-ribbon,
+.theme-dark .workspace-tab-container {
+  background: linear-gradient(-45deg, #0a0a1a, #0f0f25, #150a2a, #0f0f25, #0a0a1a) !important;
+  background-size: 400% 400% !important;
+  animation: ambientShift 30s ease infinite;
+}
+
+/* --- Workspace leaf: glass card --- */
+.theme-dark .workspace-leaf,
+.theme-dark .mod-root .workspace-leaf {
+  background: var(--glass-surface) !important;
+  border: 1px solid var(--glass-border) !important;
+  border-radius: 12px !important;
+  margin: 4px;
+  box-shadow: var(--glass-shadow);
+}
+
+/* --- Active leaf: subtle purple glow --- */
+.theme-dark .mod-root .workspace-leaf.mod-active {
+  box-shadow: 0 0 24px rgba(124, 58, 237, 0.08), var(--glass-shadow);
+  border-color: rgba(124, 58, 237, 0.2) !important;
+}
+
+/* --- Workspace split background fill --- */
+.theme-dark .workspace-split.mod-horizontal > * > .workspace-leaf-resize-handle,
+.theme-dark .workspace-split.mod-left-split > .workspace-leaf-resize-handle,
+.theme-dark .workspace-split.mod-right-split > .workspace-leaf-resize-handle {
+  background: transparent;
+}
+
+/* --- Sidebar: solid dark (avoid backdrop-filter on scrollable panels) --- */
+.theme-dark .workspace-split.mod-left-split,
+.theme-dark .workspace-split.mod-right-split {
+  background: rgba(12, 12, 24, 0.95) !important;
+  border: none !important;
+}
+
+.theme-dark .workspace-ribbon {
+  background: var(--glass-background) !important;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-right: 1px solid var(--glass-border) !important;
+}
+
+/* --- Sidebar items: glass pills --- */
+.theme-dark .nav-folder-title,
+.theme-dark .nav-file-title {
+  border-radius: 8px;
+  margin: 1px 6px;
+  padding: 4px 8px;
+  transition: background 0.12s ease, color 0.12s ease, box-shadow 0.12s ease;
+  background: transparent;
+  border: 1px solid transparent;
+  line-height: 1.4;
+}
+
+.theme-dark .nav-file-title:hover,
+.theme-dark .nav-folder-title:hover {
+  background: var(--glass-surface-hover) !important;
+  border-color: var(--glass-border);
+}
+
+.theme-dark .nav-file-title.is-active {
+  background: linear-gradient(135deg, var(--glass-accent), var(--glass-accent2)) !important;
+  color: white !important;
+  box-shadow: 0 2px 12px rgba(124, 58, 237, 0.3);
+  border-color: transparent;
+}
+
+/* --- Status bar: glass strip --- */
+.theme-dark .status-bar {
+  background: var(--glass-background) !important;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-top: 1px solid var(--glass-border) !important;
+}
+
+/* --- View header: glass --- */
+.theme-dark .view-header {
+  background: var(--glass-background) !important;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--glass-border) !important;
+}
+
+.theme-dark .view-header-title {
+  background: linear-gradient(135deg, var(--glass-accent2), #c084fc);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: 700;
+}
+
+/* --- Tab headers: glass --- */
+.theme-dark .workspace-tab-header {
+  background: transparent !important;
+  border-radius: 8px;
+  transition: background 0.12s ease, border-color 0.12s ease;
+  border: 1px solid transparent;
+}
+
+.theme-dark .workspace-tab-header:hover {
+  background: rgba(124, 58, 237, 0.1) !important;
+  border-color: rgba(124, 58, 237, 0.15);
+}
+
+.theme-dark .workspace-tab-header.is-active {
+  background: linear-gradient(135deg, var(--glass-accent), var(--glass-accent2)) !important;
+  box-shadow: 0 2px 12px rgba(124, 58, 237, 0.3);
+  border-color: transparent;
+}
+
+/* --- Tab header inner icon color on active --- */
+.theme-dark .workspace-tab-header.is-active .workspace-tab-header-inner-icon svg {
+  color: white !important;
+}
+
+/* --- Markdown content: glass card styling --- */
+.theme-dark .markdown-preview-view,
+.theme-dark .markdown-source-view {
+  background: transparent !important;
+}
+
+.theme-dark .markdown-preview-view p,
+.theme-dark .markdown-source-view p {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* --- Inline code: glass tag --- */
+.theme-dark .markdown-rendered code {
+  background: rgba(124, 58, 237, 0.15) !important;
+  color: #c084fc !important;
+  border: 1px solid rgba(124, 58, 237, 0.2);
+  border-radius: 6px;
+  padding: 2px 8px;
+  font-weight: 500;
+}
+
+/* --- Code blocks: glass prism --- */
+.theme-dark .markdown-rendered pre {
+  background: linear-gradient(135deg, rgba(15, 15, 35, 0.95), rgba(25, 15, 45, 0.95)) !important;
+  border: 1px solid var(--glass-border);
+  border-radius: 14px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05), 0 4px 16px rgba(0, 0, 0, 0.3);
+}
+
+/* --- Blockquotes: glass edge --- */
+.theme-dark .markdown-rendered blockquote {
+  background: linear-gradient(135deg, rgba(124, 58, 237, 0.08), rgba(168, 85, 247, 0.05)) !important;
+  border-left: 4px solid var(--glass-accent);
+  border-radius: 0 12px 12px 0;
+  backdrop-filter: blur(4px);
+}
+
+/* --- Tables: glass --- */
+.theme-dark .markdown-rendered table {
+  background: rgba(255, 255, 255, 0.03) !important;
+  border: 1px solid var(--glass-border);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.theme-dark .markdown-rendered th {
+  background: linear-gradient(135deg, rgba(124, 58, 237, 0.3), rgba(168, 85, 247, 0.2)) !important;
+  color: white;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-size: 0.78rem;
+}
+
+.theme-dark .markdown-rendered td {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.theme-dark .markdown-rendered tr:hover td {
+  background: rgba(124, 58, 237, 0.08) !important;
+}
+
+/* --- Search: glass --- */
+.theme-dark .search-result-container {
+  background: transparent;
+}
+
+.theme-dark .search-result-file-title {
+  border-radius: 8px;
+  transition: all 0.15s ease;
+}
+
+.theme-dark .search-result-file-matched-text {
+  background: var(--glass-accent) !important;
+  color: white !important;
+  border-radius: 4px;
+}
+
+/* --- Graph view: glass overlay --- */
+.theme-dark .graph-view.color-fill {
+  color: var(--glass-accent2);
+}
+
+/* --- Scrollbar: subtle glass --- */
+.theme-dark ::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--glass-accent), var(--glass-accent2)) !important;
+  border-radius: 8px;
+  border: 2px solid transparent;
+}
+
+.theme-dark ::-webkit-scrollbar-track {
+  background: transparent !important;
+}
+
+/* --- Embedded notes: glass --- */
+.theme-dark .markdown-embed {
+  background: rgba(124, 58, 237, 0.06) !important;
+  border-left: 3px solid var(--glass-accent) !important;
+  border-radius: 0 12px 12px 0 !important;
+  backdrop-filter: blur(4px);
+  padding: 1rem !important;
+}
+
+/* --- Callouts: glass --- */
+.theme-dark .callout {
+  background: rgba(255, 255, 255, 0.03) !important;
+  backdrop-filter: blur(8px);
+  border-radius: 14px !important;
+  border: 1px solid var(--glass-border) !important;
+}
+
+.theme-dark .callout-title {
+  font-weight: 600;
+}
+
+/* --- Mermaid diagrams: glass container --- */
+.theme-dark .mermaid {
+  background: rgba(255, 255, 255, 0.02) !important;
+  border-radius: 16px;
+  border: 1px solid var(--glass-border);
+  padding: 1.5rem;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* --- Horizontal rule: gradient --- */
+.theme-dark .markdown-rendered hr {
+  background: linear-gradient(90deg, transparent, var(--glass-accent), var(--glass-accent2), var(--glass-accent), transparent) !important;
+  height: 1px;
+  opacity: 0.5;
+}
+
+/* --- Settings: glass --- */
+.theme-dark .vertical-tab-header,
+.theme-dark .vertical-tab-nav-item {
+  background: transparent !important;
+}
+
+.theme-dark .vertical-tab-nav-item.is-active {
+  background: linear-gradient(135deg, var(--glass-accent), var(--glass-accent2)) !important;
+  color: white;
+}
+
+/* --- Prompt/modal: glass --- */
+.theme-dark .prompt,
+.theme-dark .modal {
+  background: var(--glass-surface) !important;
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid var(--glass-border);
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.5);
+  border-radius: 16px !important;
+}
+
+/* --- Suggestion item: glass --- */
+.theme-dark .suggestion-item {
+  border-radius: 8px;
+  margin: 1px 4px;
+}
+
+.theme-dark .suggestion-item.is-selected {
+  background: linear-gradient(135deg, var(--glass-accent), var(--glass-accent2)) !important;
+  color: white;
+}
+
+/* --- Popover / hover preview: glass --- */
+.theme-dark .popover.hover-popover {
+  background: var(--glass-surface) !important;
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid var(--glass-border);
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+}
+
+/* --- Nav header: glass accent --- */
+.theme-dark .nav-header {
+  background: transparent !important;
+  border-bottom: 1px solid var(--glass-border);
+  padding: 8px;
+}
+
+.theme-dark .nav-buttons-container {
+  gap: 4px;
+}
+
+.theme-dark .nav-action-button {
+  border-radius: 8px;
+  transition: all 0.15s ease;
+}
+
+.theme-dark .nav-action-button:hover {
+  background: rgba(124, 58, 237, 0.2) !important;
+  color: var(--glass-accent2);
+}
+
+/* --- Empty state: subtle glow --- */
+.theme-dark .empty-state {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+/* --- Clickable tags: glass pill --- */
+.theme-dark .tag:not(.token) {
+  background: rgba(124, 58, 237, 0.2) !important;
+  color: #c084fc !important;
+  border: 1px solid rgba(124, 58, 237, 0.25);
+  border-radius: 20px;
+  padding: 1px 12px;
+  font-weight: 500;
+  backdrop-filter: blur(4px);
+}
+
+.theme-dark .tag:not(.token):hover {
+  background: linear-gradient(135deg, var(--glass-accent), var(--glass-accent2)) !important;
+  color: white !important;
+}
+
+/* --- Ribbon icons: glass accent --- */
+.theme-dark .clickable-icon:hover {
+  background: rgba(124, 58, 237, 0.2) !important;
+  color: var(--glass-accent2);
+}
+
+/* --- Title bar: subtle top glow --- */
+.theme-dark .titlebar {
+  background: transparent !important;
+  border-bottom: 1px solid var(--glass-border);
+}
+
+/* --- Collapse indicator --- */
+.theme-dark .collapse-icon svg {
+  color: var(--glass-accent2);
+}
+
+/* --- Workspace divider: subtle glow --- */
+.theme-dark .workspace-leaf-resize-handle {
+  background: linear-gradient(180deg, transparent, var(--glass-accent), transparent) !important;
+  opacity: 0.2;
+  width: 2px;
+}
+
+/* -- Nav file title count bezel --- */
+.theme-dark .nav-file-tag {
+  background: var(--glass-accent) !important;
+  color: white;
+  border-radius: 10px;
+  padding: 0 8px;
+  font-size: 0.65rem;
+  font-weight: 600;
+}

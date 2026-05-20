@@ -1,0 +1,5 @@
+{
+  "daily": { "folder": "17 Journal", "format": "YYYY-MM-DD", "template": "19 Templates/Daily Log.md" },
+  "weekly": { "folder": "14 Execution System/Weekly", "format": "gggg-[W]ww", "template": "19 Templates/Weekly Review.md" },
+  "monthly": { "folder": "14 Execution System/Monthly", "format": "YYYY-MM", "template": "19 Templates/Monthly Review.md" }
+}

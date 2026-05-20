@@ -1,0 +1,11 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Obsidian
+obsidian-vault/.obsidian/workspace.json
+obsidian-vault/Untitled*.base
+*.zip
+
+# Temp
+tmp/

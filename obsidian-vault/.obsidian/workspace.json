@@ -1,0 +1,204 @@
+{
+  "main": {
+    "id": "3986b583c0f4796f",
+    "type": "split",
+    "children": [
+      {
+        "id": "f447ab96422218c3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0ae54e80eb02382d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00 Dashboard/Career Dashboard.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Career Dashboard"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "91a2928a24d5c426",
+    "type": "split",
+    "children": [
+      {
+        "id": "bf7f8a244388fba1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0d1bd216a2aefbc9",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "3695c574c86e896e",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "d6064af61fca8f16",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "789357f01ebb6c1c",
+    "type": "split",
+    "children": [
+      {
+        "id": "adb99f2cc295c4d4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "58611a62d752e8cc",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "11 Europe Relocation/Countries/Germany.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Germany"
+            }
+          },
+          {
+            "id": "97dc21ac3aed5d38",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "11 Europe Relocation/Countries/Germany.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Germany"
+            }
+          },
+          {
+            "id": "98be5d78bb57e137",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "1a75838ecbff58c9",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "e952f84da346945d",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "11 Europe Relocation/Countries/Germany.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Germany"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "markdown-importer:Open format converter": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "0ae54e80eb02382d",
+  "lastOpenFiles": [
+    "00 Dashboard/Main Dashboard.md",
+    "02 Backend Roadmap/Personalized 18-Month Roadmap.md",
+    "README.md",
+    "00 Dashboard/Career Dashboard.md",
+    "Untitled 2.base",
+    "Untitled 1.base",
+    "Untitled.base",
+    "10 Remote Career/Application Tracking.md",
+    "07 AI Engineering Transition/AI Integration Milestones.md",
+    "10 Remote Career/Freelance Strategy.md",
+    "11 Europe Relocation/Countries/Germany.md",
+    "01 Career Strategy/Strategy D - Backend to AI Engineering.md",
+    "01 Career Strategy/Stack Comparison.md",
+    "01 Career Strategy/Multiple Career Strategies.md",
+    "01 Career Strategy/MOC - Career Strategy.md"
+  ]
+}

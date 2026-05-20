@@ -1,0 +1,17 @@
+{
+  "accentColor": "#7c3aed",
+  "theme": "obsidian",
+  "cssTheme": "Catppuccin",
+  "interfaceFontFamily": "Inter",
+  "textFontFamily": "Inter",
+  "monospaceFontFamily": "JetBrains Mono",
+  "baseFontSize": 15,
+  "enabledCssSnippets": [
+    "vault-aesthetics",
+    "glassmorphic-theme"
+  ],
+  "showViewHeader": true,
+  "nativeMenus": false,
+  "translucency": false,
+  "showRibbon": true
+}
